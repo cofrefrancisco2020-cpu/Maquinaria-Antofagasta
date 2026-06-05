@@ -1,4 +1,4 @@
-# Maquinaria Antofagasta - Version 02
+# Maquinaria Antofagasta - Version 03
 
 ## Fecha
 
@@ -6,7 +6,7 @@
 
 ## Objetivo de la version
 
-Mejorar la primera version incorporando mas presencia visual de maquinaria en la zona posterior al hero, para evitar que el sitio se sienta demasiado limpio o vacio para el rubro industrial.
+Mantener las mejoras visuales de Version-02 y simplificar la organizacion del proyecto dejando todos los recursos dentro de una sola carpeta `assets`.
 
 ## Cambios realizados
 
@@ -22,6 +22,8 @@ Mejorar la primera version incorporando mas presencia visual de maquinaria en la
 - Nueva franja visual de operacion local con fotografia referencial grande.
 - Menos espacio blanco entre el hero, la propuesta de valor y la seccion de servicios.
 - Encabezado de servicios ajustado con texto de apoyo para reforzar el enfoque comercial.
+- Carpeta de recursos simplificada: todos los SVG, WebP y PNG quedaron directamente en `assets`.
+- Rutas internas actualizadas para que todos los recursos apunten directamente a `assets/...`.
 
 ## Archivos incluidos
 
@@ -29,12 +31,12 @@ Mejorar la primera version incorporando mas presencia visual de maquinaria en la
 - `styles.css`
 - `script.js`
 - `README.md`
-- `assets/images/hero-maquinaria-antofagasta.webp`
-- `assets/images/retroexcavadora-referencial.webp`
-- `assets/images/excavadora-aridos-referencial.webp`
-- `assets/images/camion-tolva-referencial.webp`
-- `assets/images/generated-originals/` con PNG originales generados como respaldo
-- `assets/icons/` con iconos SVG locales
+- `assets/hero-maquinaria-antofagasta.webp`
+- `assets/retroexcavadora-referencial.webp`
+- `assets/excavadora-aridos-referencial.webp`
+- `assets/camion-tolva-referencial.webp`
+- `assets/*.png` con PNG originales generados como respaldo
+- `assets/*.svg` con iconos SVG locales
 
 ## Observaciones para futuras mejoras
 
